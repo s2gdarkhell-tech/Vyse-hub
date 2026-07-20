@@ -1,2 +1,0 @@
-getgenv().SCRIPT_KEY = "KEYLESS"
-loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/6e3d3e22189be7ca4011ae34fe66b996dc7463780437e5ba2a9fcf4b3e40d2bc/download"))()
